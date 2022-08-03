@@ -5,4 +5,4 @@
 * [Printers]()
 * [Network shares]()
 
-> [Official corporation from Microsoft](https://www.microsoft.com/en-us/windowsforbusiness/compare)
+> [Official comparison from Microsoft](https://www.microsoft.com/en-us/windowsforbusiness/compare)
